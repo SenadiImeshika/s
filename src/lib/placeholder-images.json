@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-home",
+      "description": "A bright and modern hospital lobby with a comfortable waiting area.",
+      "imageUrl": "https://images.unsplash.com/photo-1586773860363-8ec8703e6aa5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxob3NwaXRhbCUyMGxvYmJ5fGVufDB8fHx8MTc2NTgzNDE0OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hospital lobby"
+    },
+    {
+      "id": "about-hospital",
+      "description": "Exterior view of the MediConnect Hub building on a sunny day.",
+      "imageUrl": "https://images.unsplash.com/photo-1586773860418-d37222d8fce3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxob3NwaXRhbCUyMGJ1aWxkaW5nfGVufDB8fHx8MTc2NTgxNTU4MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hospital building"
+    },
+    {
+      "id": "news-1",
+      "description": "A group of diverse doctors in a collaborative meeting.",
+      "imageUrl": "https://images.unsplash.com/photo-1583147986942-2249ecc53aa8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZG9jdG9ycyUyMG1lZXRpbmd8ZW58MHx8fHwxNzY1ODY5MzU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "doctors meeting"
+    },
+    {
+      "id": "news-2",
+      "description": "Close-up of a scientist working in a modern laboratory.",
+      "imageUrl": "https://images.unsplash.com/photo-1707944745911-64b7d6d1c31d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2NpZW50aXN0JTIwbGFib3JhdG9yeXxlbnwwfHx8fDE3NjU4NTQyNjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "scientist laboratory"
+    },
+    {
+      "id": "news-3",
+      "description": "A community health fair event with people interacting at booths.",
+      "imageUrl": "https://images.unsplash.com/photo-1761250027507-c0be614c0254?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoZWFsdGglMjBmYWlyfGVufDB8fHx8MTc2NTg2OTM1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "health fair"
+    },
+    {
+      "id": "news-4",
+      "description": "A senior patient smiling while talking to a caring nurse.",
+      "imageUrl": "https://images.unsplash.com/photo-1633488781325-d36e6818d0c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwYXRpZW50JTIwbnVyc2V8ZW58MHx8fHwxNzY1ODY5MzU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "patient nurse"
+    },
+    {
+      "id": "news-5",
+      "description": "A person using a smartphone to access telehealth services.",
+      "imageUrl": "https://images.unsplash.com/photo-1576091160501-bbe57469278b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx0ZWxlaGVhbHRofGVufDB8fHx8MTc2NTg2OTM1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "telehealth"
+    }
+  ]
 }
